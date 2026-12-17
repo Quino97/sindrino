@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "site": {
     "name": "Sindrino Matthews",
-    "tagline": "athlete, coach, runner",
+    "tagline": "human. coach. runner.",
     "heroEyebrow": "FOR THE LOVE OF THE RUN",
-    "heroTitle": "Run with purpose.\nGo beyond.",
-    "heroDescription": "From the rhythm of the cross country course to the freedom of the mountains. Find your stride, chase your potential, and enjoy the journey.",
+    "heroTitle": "Climb hard.\nEarn the view.",
+    "heroDescription": "Busy weeks, big goals. I help you fit the miles & your flow around your life, ensuring that you toe the line ready to run your time.",
     "heroImage": "assets/landscape-sa.jpg",
     "heroCredit": "Photo: Asher Pardey / Unsplash",
-    "introEyebrow": "THE ATHLETE. THE COACH. THE HUMAN.",
+    "introEyebrow": "THE HUMAN. THE COACH. THE ATHLETE.",
     "introTitle": "A little grit.\nA lot of heart.",
-    "introText": "Meet Sindrino Matthews: athlete and coach with Running with Wolves and Must Love Hills Run Crew. From the rhythm of cross country to the freedom of a mountain trail, his world is built around a love of running and the people who make every kilometre count.",
+    "introText": "I’m Sindrino Matthews, an athlete and coach with Running with Wolves and Must Love Hills Run Crew. From the rhythm of cross country to the freedom of a mountain trail, my world is built around a love of running and the people who make every kilometre count.",
     "introImage": "assets/photos/utct-2025-09.webp",
     "manifestoTitle": "Your journey.\nYour pace.\nYour potential.",
     "manifestoText": "A first start line. A new distance. A goal that feels just out of reach. There’s room for all of it here.",
@@ -36,9 +36,9 @@
     "heroLocation": "Blyde River Canyon, South Africa",
     "heroAlt": "Forested slopes and the Blyde River below the mountains of South Africa",
     "substack": "https://substack.com/@betweenthestrides",
-    "substackLabel": "Read more on my Substack, Between The Strides",
-    "metaTitle": "Sindrino Matthews | Athlete, coach, runner",
-    "metaDescription": "Running coaching with Sindrino Matthews. Personal training, race block plans and stories from road, cross country and trail.",
+    "substackLabel": "Read more on my Substack, Between The Strides - expected start date: Jan 2027",
+    "metaTitle": "Sindrino Matthews | human, coach, athlete",
+    "metaDescription": "Running coaching with Sindrino Matthews. \nPersonal training, race block plans and stories from road, cross country and trail.",
     "introImageAlt": "Sindrino smiling in a relaxed portrait at UTCT",
     "manifestoImageAlt": "Runners on a South African mountain trail",
     "contactImageAlt": "A relaxed portrait of Sindrino at the track",
@@ -50,7 +50,7 @@
     "eyebrow": "SINDRINO MATTHEWS · THE ATHLETE",
     "headline": "Always a runner.\nAlways becoming.",
     "intro": "Sindrino Matthews is a runner, Burnt Studios athlete, and coach with Running with Wolves and Must Love Hills Run Crew. From fast road efforts to mountain trails, this is a window into the training, the race days, and the people behind the miles.",
-    "bio": "Running is both a personal pursuit and a shared experience for Sindrino. Alongside his own training and racing, he coaches with Running with Wolves and Must Love Hills Run Crew. His story moves between road, cross country, and trail, with community at its heart. Explore the crew’s feature on Sindrino and follow the journey through his running links below.",
+    "bio": "Running is both a personal pursuit and a shared experience for me. Alongside my own training and racing, I coach for Running with Wolves and Must Love Hills Run Crew. My story moves between road, cross country, and trail, with community at its heart. Explore the crew’s feature on me and follow the journey through his running links below.",
     "image": "assets/photos/run-35.webp",
     "disciplines": [
       "Trail",
@@ -62,18 +62,18 @@
     "benchmarks": [
       {
         "label": "Half marathon",
-        "time": "≈ 1:15:00",
-        "note": "21.1 km · approximate"
+        "time": "1:15:16",
+        "note": "21.1 km · Gun Run 21km 2026"
       },
       {
-        "label": "5 km",
-        "time": "≈ 16:30",
-        "note": "5 km · approximate"
+        "label": "10 km",
+        "time": "35:12",
+        "note": "10km · Silver Queen 10km 2024"
       },
       {
         "label": "Trail",
-        "time": "Two wins",
-        "note": "MUT Lite men’s champion · 2024 & 2025"
+        "time": "3 wins",
+        "note": "2024 & 2025 MUT Lite men’s champion · 2026 Dryland Traverse Mixed Team champion with Mila Geldenhuys"
       }
     ],
     "links": [
@@ -86,7 +86,7 @@
         "url": "https://bit.ly/4fg3A48"
       },
       {
-        "label": "Sindrino’s running links",
+        "label": "Sindrino’s linktree",
         "url": "https://linktr.ee/_sindrino"
       }
     ],
@@ -94,23 +94,37 @@
       {
         "event": "MUT by UTMB · MUT Lite",
         "date": "2025",
-        "result": "1st men · 49:40",
-        "distance": "12 km trail",
+        "result": "1st Overall · 49:40",
+        "distance": "11 km trail",
         "link": "https://diverge.info/2025/05/26/mut-by-utmb-records-tumble-and-women-excel-in-2025-edition/"
       },
       {
         "event": "MUT by UTMB · MUT Lite",
         "date": "2024",
-        "result": "1st men · 47:20",
+        "result": "1st Overall · 47:20",
         "distance": "11 km trail",
         "link": "https://diverge.info/2024/05/28/mut-by-utmb-douglas-pickard-wins-2024-title/"
       },
       {
         "event": "Gone For Good · Lite challenge",
         "date": "2023",
-        "result": "45:07",
+        "result": "1st Overall 45:07",
         "distance": "10 km virtual trail challenge",
         "link": "https://protectthewestcoast.org/post/gone-for-good-2023-recap/"
+      },
+      {
+        "event": "UTCT PT55",
+        "date": "2025 & 2026",
+        "result": "6:58 & 7:20",
+        "distance": "55",
+        "link": "https://www.ultratrailcapetown.com/results"
+      },
+      {
+        "event": "UTCT EX23",
+        "date": "2023",
+        "result": "4th Overall1 · 2:23:02",
+        "distance": "23km",
+        "link": "https://sportraxs.com/events/461/races/1100"
       }
     ],
     "goals": [],
@@ -144,11 +158,11 @@
     "photographerURL": "",
     "imageAlt": "Sindrino Matthews running",
     "resultsLabel": "See all my race results",
-    "resultsURL": "https://docs.google.com/spreadsheets/d/1G-LxM81hkNAEdo5RBsukaOtNRCaXPoYW/edit?usp=drive_link"
+    "resultsURL": "https://drive.google.com/file/d/1fcBdW-C4SedYDWlwO15D5TfpC-MKd21h/view?usp=drive_link"
   },
   "coaching": {
     "headline": "Built around you.\nMade for the long run.",
-    "intro": "Coach with Sindrino Matthews, a Running with Wolves and Must Love Hills Run Crew coach, and an athlete across road, track, and trail. Start with a conversation about your goals, your everyday life, and what keeps you coming back to running.",
+    "intro": "Coach with Sindrino Matthews, a Running with Wolves and Must Love Hills Run Crew coach, and an athlete across road, cross country, and trail. Start with a conversation about your goals, your everyday life, and what keeps you coming back to running.",
     "image": "assets/photos/coaching-whistle.webp",
     "philosophy": [
       {
@@ -156,7 +170,7 @@
         "text": "Your running belongs in your life. Start with your experience, commitments, and ambitions, and build a rhythm that makes sense for you."
       },
       {
-        "title": "Consistency over heroics",
+        "title": "Consistency over intensity",
         "text": "Give the everyday work a purpose. Make room for easy running, focused sessions, and time to recover, rather than chasing a breakthrough every day."
       },
       {
@@ -215,10 +229,10 @@
         "description": "Take stock of energy, enjoyment, and what to adjust next."
       }
     ],
-    "imageAlt": "Sindrino coaching at the track with a whistle and stopwatch",
+    "imageAlt": "Sindrino coaching at the track with Must Love Hills Run Crew",
     "imagePosition": "50% 50%",
     "groupImage": "assets/photos/run-08.webp",
-    "groupImageAlt": "Sindrino and the running group at the track"
+    "groupImageAlt": "Sindrino coaching at Cape Town Marathon Track Night"
   },
   "team": {
     "headline": "Individual journeys.\nShared ambition.",
@@ -368,15 +382,15 @@
     "headline": "A goal worth chasing.\nSupport that fits.",
     "intro": "A starting point for the next step. Explore a focused consultation, ongoing coaching, or a block built around your next race.",
     "draft": false,
-    "draftLabel": "Proposed coaching rates · awaiting confirmation",
-    "note": "Prices in South African rand. Let’s talk about your goals and the support that fits your running."
+    "draftLabel": "Proposed coaching rates",
+    "note": "Prices in South African rand. Let’s talk about your goals and the support that fits your running needs."
   },
   "plans": [
     {
       "id": "consultation",
       "name": "Consultation",
       "eyebrow": "A CLEAR NEXT STEP",
-      "price": "R450",
+      "price": "R400",
       "period": "Once-off",
       "description": "A focused conversation about your running and where you want to go.",
       "features": [
@@ -475,7 +489,7 @@
   "ui": {
     "navigation": {
       "athlete": "The Athlete",
-      "coaching": "Coaching",
+      "coaching": "My Coaching",
       "athletes": "My Athletes",
       "journal": "Field notes",
       "plans": "Plans & pricing",
@@ -497,7 +511,7 @@
       "home": "Back to the start"
     },
     "home": {
-      "stamp": "ATHLETE · COACH · RUNNER",
+      "stamp": "HUMAN · COACH · ATHLETE",
       "portraitLabel": "",
       "portraitNote": "More than the miles.",
       "locationLine": "ROOTED IN NATURE. BUILT TO GO BEYOND."
@@ -528,7 +542,7 @@
       "photoPrefix": "Photo: "
     },
     "coaching": {
-      "eyebrow": "COACHING WITH SINDRINO",
+      "eyebrow": "COACHING WITH DRINO",
       "approach": "THE APPROACH",
       "approachTitle": "Good running starts\nwith understanding you.",
       "process": "FROM A CONVERSATION TO A COMMITMENT",
